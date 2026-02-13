@@ -1,0 +1,142 @@
+:root {
+  --bg:#f5f1ec;
+  --card:#ffffff;
+  --text:#222;
+  --muted:#777;
+  --gradient:linear-gradient(90deg,#ff7a18,#ff4e50);
+}
+
+body.dark {
+  --bg:#1e1e1e;
+  --card:#2c2c2c;
+  --text:#f5f5f5;
+  --muted:#aaa;
+}
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s;
+}
+
+.app{
+  max-width:550px;
+  margin:40px auto;
+  padding:20px;
+}
+
+.top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  background:var(--gradient);
+  color:white;
+  padding:15px;
+  border-radius:20px;
+  font-size:20px;
+}
+
+#themeToggle{
+  border:none;
+  background:var(--card);
+  padding:8px 12px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+h1{
+  margin:20px 0 5px;
+}
+
+.progress-bar{
+  height:8px;
+  background:#ddd;
+  border-radius:20px;
+  overflow:hidden;
+  margin:10px 0 20px;
+}
+
+#progress{
+  height:8px;
+  width:0%;
+  background:var(--gradient);
+  transition:.3s;
+}
+
+.filters{
+  display:flex;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.filter{
+  border:none;
+  padding:8px 15px;
+  border-radius:20px;
+  cursor:pointer;
+  background:var(--card);
+}
+
+.filter.active{
+  background:var(--gradient);
+  color:white;
+}
+
+.add-box{
+  display:flex;
+  gap:8px;
+  background:var(--card);
+  padding:12px;
+  border-radius:20px;
+  margin-bottom:20px;
+}
+
+.add-box input, .add-box select{
+  padding:6px;
+}
+
+.add-box button{
+  background:var(--gradient);
+  border:none;
+  color:white;
+  padding:8px 14px;
+  border-radius:12px;
+  cursor:pointer;
+}
+
+.task{
+  background:var(--card);
+  padding:15px;
+  border-radius:20px;
+  margin-bottom:12px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.task.completed span{
+  text-decoration:line-through;
+  color:var(--muted);
+}
+
+.task .badge{
+  padding:4px 8px;
+  border-radius:10px;
+  font-size:12px;
+  margin-left:auto;
+}
+
+.low{ background:#d4edda; color:#155724; }
+.medium{ background:#ffeeba; color:#856404; }
+.high{ background:#f8d7da; color:#721c24; }
+
+.task small{
+  display:block;
+  font-size:12px;
+  color:var(--muted);
+}
